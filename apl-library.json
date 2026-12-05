@@ -1,0 +1,20 @@
+{
+  "name": "decomp2dbg",
+  "package": "decomp2dbg",
+  "version": "1.0.0",
+  "title": "مكتبة decomp2dbg — مكتبة decomp2dbg للغة APL للغة APL",
+  "description": "مكتبة decomp2dbg للغة APL. كلمات عربية للغة APL تلف حزمة decomp2dbg.",
+  "entry": "decomp2dbg_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "decomp2dbg"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "decomp2dbg"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-decomp2dbg"
+}
